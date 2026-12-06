@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+    filter: drop-shadow(0 0 25px rgba(244, 114, 182, 0.45));
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+    filter: drop-shadow(0 0 45px rgba(168, 85, 247, 0.6));
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+@keyframes breatheCircle {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.4); } /* Inhale 4s */
+  60% { transform: scale(1.4); } /* Hold 7s */
+  100% { transform: scale(1); }  /* Exhale 8s */
+}
+
+.animate-breathe {
+  animation: breatheCircle 19s ease-in-out infinite;
+}
+

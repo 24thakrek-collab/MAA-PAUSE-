@@ -1,0 +1,6 @@
+{
+  "name": "MAA-PAUSE — The Silent Postpartum Support System",
+  "description": "An empathetic, AI-powered maternal mental health and postpartum support companion designed for mothers who struggle to explain their emotional distress, helping them connect with family and professional care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
